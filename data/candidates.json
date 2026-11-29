@@ -1,7 +1,85 @@
 {
-  "updated": "2026-11-29T10:50",
-  "count": 249,
+  "updated": "2026-11-29T20:27",
+  "count": 243,
   "candidates": [
+    {
+      "id": "0c845cd7a374",
+      "title": "フレスポ八潮にアエナ、1月28日オープン予定",
+      "source": "やしおん",
+      "date": "2026-11-29T18:00",
+      "city": [
+        "tsukuba"
+      ],
+      "category": "gourmet",
+      "emoji": "🍜",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9rbDV6WDYwRFJXaWpSSUZ1b3FUM1VxM1lxdm5xeWZFTkZnRWlkbnRjbVp0eHg0am9NNUtLY3ZBT0FBUU0?oc=5",
+      "sure": false
+    },
+    {
+      "id": "0c1c960a66ec",
+      "title": "【茨城県議会議員選挙2026】候補予定者一覧｜いつ？定数62・全32選挙区の顔ぶれと無投票",
+      "source": "選挙ドットコム",
+      "date": "2026-11-29T17:43",
+      "city": [
+        "tsukubamirai"
+      ],
+      "category": "news",
+      "emoji": "📰",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sSGdieEN4TUV4bTRTbW1yTFgtaUNFbTJJT3ROWGtweHAzdUVSS2hfMlp3V0xtTllBRm1fd3RYVVN3c29iOG5TNTYyc3NKeWJCMEFCbFBYLUxzd2IwcTBj?oc=5",
+      "sure": true
+    },
+    {
+      "id": "1646410738b1",
+      "title": "新着情報“ノートX DIG－S”2015年式ブリリアントホワイトパール入荷しました！",
+      "source": "中古車のガリバー",
+      "date": "2026-11-29T15:53",
+      "city": [
+        "moriya"
+      ],
+      "category": "news",
+      "emoji": "📰",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYjF4dXA1TEM3XzFTWVJSUVNyNmF0LTdxb0gzZ1JjYTVNMGJackx2RU9CN0p6TnpKa0dSOUdVcEVXYkJPcGI2Nnd6UHpxbzYtc21QWjV4UHFUeGt6VzR5QTdLM2cwVW9TcU9taEY0RnlvWHhrUTJUUHZ0YmhhQzdHUmFR?oc=5",
+      "sure": false
+    },
+    {
+      "id": "689dee135558",
+      "title": "広東料理店とカフェテリア形式の食堂オープン つくば駅前ビル別棟",
+      "source": "NEWSつくば",
+      "date": "2026-11-29T14:10",
+      "city": [
+        "tsukuba"
+      ],
+      "category": "gourmet",
+      "emoji": "🍜",
+      "url": "https://newstsukuba.jp/63238/29/11/",
+      "sure": true
+    },
+    {
+      "id": "4458cc14b63e",
+      "title": "新着情報“スペーシアカスタムハイブリッドXSターボ”2024年式ピュアホワイトパール入荷しました！",
+      "source": "中古車のガリバー",
+      "date": "2026-11-29T12:49",
+      "city": [
+        "moriya"
+      ],
+      "category": "news",
+      "emoji": "📰",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYjl2ajhUbWtDemg0RTNQMzhzV29zMWRRcXlURVNuOVdfS1A2emlydnJOS3djMU1xV1ljWHUyS0RNMk5DanY5QzBianVFWHl0Rzk3NjVYbUYybHAwVFJXWHN1VF9GX0RKbDk1bFZZX1BWRnphQWhsWkdhVWhtUFlJR05n?oc=5",
+      "sure": false
+    },
+    {
+      "id": "d998c471704a",
+      "title": "科学や工作でワクワク体験 茨城・つくばで科学フェスティバル",
+      "source": "Yahoo!ニュース",
+      "date": "2026-11-29T11:15",
+      "city": [
+        "tsukuba"
+      ],
+      "category": "event",
+      "emoji": "🎪",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHVVhONkQ1UnVaUWNhNk5Kd0x0R3ZNbUF5dEhJNW5OS3JET09jZER0S3JULTl3eTNENHdCcEUxZlVmTGp1OUZaeklhdUFmcnVjQUJxRHN1T092WFk3dnFUcjdEZFo4amo4QVpacUpLeXZkYS1uN0IzMVIxMjh4RVE?oc=5",
+      "sure": true
+    },
     {
       "id": "c60e6ad46bfe",
       "title": "茨城県で最大震度1の地震 茨城県・日立市（TBS NEWS DIG Powered by JNN）",
@@ -135,6 +213,17 @@
       "sure": true
     },
     {
+      "id": "becf76363e33",
+      "title": "茨城県の過去の天気(実況天気・2026年11月28日)",
+      "source": "tenki.jp",
+      "date": "2026-11-29T01:31",
+      "city": [],
+      "category": "ibaraki",
+      "emoji": "🗾",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Yek1jWExlczdfdHE1NG00UGdkRWhjMVBfSDdKWTBBR3FiQi03WEVhVXk5Qjl2eUhoX3FoOTRhbXhBR0xocmVzdDluYzZMajRDOGZGZXJ1NUI0dw?oc=5",
+      "sure": true
+    },
+    {
       "id": "c32dad8f6953",
       "title": "水戸店グランドオープン１２月１２日 ご紹介！！！",
       "source": "中古車のガリバー",
@@ -159,6 +248,17 @@
       "emoji": "📰",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBua0NnMU5HSHlmajBiS1ZfQUdNWVdCdThzSVkzMGN0dFZHNVpjY3g2WmlyTzY1d1VKUlNLanFMMW5KZGFxQ1pVM2tLQTU5dTZ0bkdWOXdic0pQTGphRzgwSHFhM0JwOXdiSUQ2RWtLR2dEX3NwSkdQd3hrMGg?oc=5",
       "sure": false
+    },
+    {
+      "id": "a6a7d8dbc170",
+      "title": "茨城県の過去のアメダス実況(2026年11月28日)(風向・風速)",
+      "source": "tenki.jp",
+      "date": "2026-11-29T00:30",
+      "city": [],
+      "category": "ibaraki",
+      "emoji": "🗾",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kTThOY0dhQi05dUJoMU90Y29LUF9WM2hDWGRiaEF2ZlU4LThzLWtpdEMyRDF0cGtCRm9zVDJkZmVuTXlTWDRRTkQxTElDVFRxSFZPaXhUY1NUNVRZQWtOaVlfVGs?oc=5",
+      "sure": true
     },
     {
       "id": "4d8688f85b00",
@@ -1297,6 +1397,19 @@
       "sure": false
     },
     {
+      "id": "9f173c63c270",
+      "title": "福岡市長選巡り、元市議らが異議申し出 再選挙ずれ込む見通し",
+      "source": "毎日新聞",
+      "date": "2026-11-27T13:52",
+      "city": [
+        "moriya"
+      ],
+      "category": "news",
+      "emoji": "📰",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84aHRXbHFIVVp1VUtyemNUS0dOYXEtNmtJdW1hNkpZME5RRWVyY3d2ZEZTOVh5TW93UTExTXAxLWgyT2g3WU9VT29TWTZKeEdWTzdEZjFGazNLUzdQbnNEM2JwTFZhZHJw?oc=5",
+      "sure": false
+    },
+    {
       "id": "f1ff11bd8479",
       "title": "茨城運輸支局、茨城県警察／水戸市公設地方卸売市場など合同荷主パトロール、違法白トラを周知",
       "source": "トラックニュース",
@@ -2156,6 +2269,32 @@
       "sure": false
     },
     {
+      "id": "de3eb44f089b",
+      "title": "官公庁オークションの売却実績",
+      "source": "取手市",
+      "date": "2026-11-26T17:00",
+      "city": [
+        "kinko"
+      ],
+      "category": "news",
+      "emoji": "📰",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYjJjV3h4RmF4WXY3UG1Wck1icWFQYlpaTmJZM0xaMUFhLUJLSVU1T09GRjM3eU5KVGloRmVhbXJPM1dWaWFpZFByVU92YUZUdzQ0dE5DbDR1Q0VDcXgzMEJpZDh5Rkk5aWFKTVZRX3B1djYtLXgxaHFRdWdIRWNpYkdKbFBBZllMLW9yOUQxRnZTYzhKaHdiSkQyVUdQbXU3NEVXNmNiaGFQVHFhQTVF?oc=5",
+      "sure": false
+    },
+    {
+      "id": "e6a54b1fb1f5",
+      "title": "取手ジャズフェスティバル2026 Part2を開催しました",
+      "source": "取手市",
+      "date": "2026-11-26T17:00",
+      "city": [
+        "kinko"
+      ],
+      "category": "event",
+      "emoji": "🎪",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUENNb195UGtORXIycDBxTjlkeWJmaEhnMGFFR2FJdHRJRHMyNk1fTEt6T2UxVEVpakhwckI5bFhxcXkwbG9FTVJscTNsNndic09VWFplRlNyYXNEUThjY2FwUHRIVlM3RG1hVkt0MkR4SmRJbnM0bWgycWtGQW43Q252YWFMWF9MdXBRSzAzbmlGX3M?oc=5",
+      "sure": true
+    },
+    {
       "id": "9141ca1a6798",
       "title": "常総市でブラジル日系移民を描く映画上映会 互いのルーツや歴史を知る機会に | 社会 | ニュース一覧",
       "source": "LuckyFM茨城放送",
@@ -2167,123 +2306,6 @@
       "emoji": "📰",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Gb2piWXBVcXFwUFBQRHRPLWJLc0t1RURtTW9Mek0tNERVWTdCMllkd05XRFAtVzFGeVNxYVFMVWpsYmJtTmh1WWQ0VlB0MWI1ZmY4djRR?oc=5",
       "sure": true
-    },
-    {
-      "id": "490bc0c57e0d",
-      "title": "常総市でブラジル日系移民を描く映画上映会　互いのルーツや歴史を知る機会に",
-      "source": "LuckyFM 茨城放送",
-      "date": "2026-11-26T16:56",
-      "city": [
-        "kinko"
-      ],
-      "category": "news",
-      "emoji": "📰",
-      "url": "https://lucky-ibaraki.com/news_list/869324/",
-      "sure": true
-    },
-    {
-      "id": "7f5fab8784f2",
-      "title": "エスカード牛久の空洞化対策「魅力ある 付加価値を」牛久市長 県議選でも議論に | 政・経 | ニュース一覧",
-      "source": "LuckyFM茨城放送",
-      "date": "2026-11-26T16:52",
-      "city": [
-        "kinko"
-      ],
-      "category": "gourmet",
-      "emoji": "🍜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3LWYyMUhNaVE1b2JwZURjbUJ5UDdDaU1tWWtoOHZBQV9pdEF0eFdxM2RDTUQwU2p6d0lPcklGWnFyZHpkTFFGNUpZWnNSQWZpTHNzZGpB?oc=5",
-      "sure": true
-    },
-    {
-      "id": "9734a6d4a92e",
-      "title": "エスカード牛久の空洞化対策「魅力ある 付加価値を」牛久市長　県議選でも議論に",
-      "source": "LuckyFM 茨城放送",
-      "date": "2026-11-26T16:52",
-      "city": [
-        "kinko"
-      ],
-      "category": "news",
-      "emoji": "📰",
-      "url": "https://lucky-ibaraki.com/news_list/869281/",
-      "sure": true
-    },
-    {
-      "id": "7cd1c81696e3",
-      "title": "【つくばみらい市】みらい平コミュニティセンターで12月20日（日）に「ミライダイラ マルシェ」が開かれます",
-      "source": "号外NET",
-      "date": "2026-11-26T16:45",
-      "city": [
-        "tsukubamirai"
-      ],
-      "category": "event",
-      "emoji": "🎪",
-      "url": "https://toride-moriya-tsukubamirai.goguynet.jp/2026/11/26/miraidaira-marche/",
-      "sure": true
-    },
-    {
-      "id": "7fbe3540ac1b",
-      "title": "トピックス",
-      "source": "つくばみらい市",
-      "date": "2026-11-26T16:43",
-      "city": [
-        "tsukubamirai"
-      ],
-      "category": "kids",
-      "emoji": "🧒",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZVVmLWd5MUh6bWc2a0dhalI1T3ViTXNWdGNwbHlZSFV2bkxuZFlkeF9qUWctMGlwOUhhcFhMdXRCbXdsQWZhUVBGU0VReW1Nb3hsZ3hvLXBHVTJ3ZVZpSURBX0RkMG1VVWRNbFFkdjZNRTV3SEplWlptdEQyaXY1RFd3eGxhM2ZaNzlIdVVaUHFtYXpfSkZ6cHpSSDA0ZEk?oc=5",
-      "sure": false
-    },
-    {
-      "id": "8dca2da4eebd",
-      "title": "JR常磐線開業130周年記念イベントを松戸駅で開催します（12月5日）",
-      "source": "取手市",
-      "date": "2026-11-26T16:01",
-      "city": [
-        "kinko"
-      ],
-      "category": "event",
-      "emoji": "🎪",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNk9Mczd6RXhGNTJEQ1NfVkExRm1BaWNTWTZNLTF1VXd2TG1jc04td2ozZ2t2bm96OHM0cmtacjRUWnJWZHRfQVh2dzJqc0x4QXBGZFlUemgyZVBmSUtSZTM2dkpRTnBYS3g0WEowdXdBaFd1RFR6UmNfMU13MVRuUldMOEkzRnV2aWhsTHNPdGJxUnZTXzQzSU05X0ZSbzhKekE?oc=5",
-      "sure": false
-    },
-    {
-      "id": "d8f58b21e0c0",
-      "title": "つくばエクスプレス柏たなか駅の入荷情報｜いま置いてあるガチャガチャ・プライズ・キャラクターくじ",
-      "source": "キャラグー",
-      "date": "2026-11-26T15:59",
-      "city": [
-        "tsukuba"
-      ],
-      "category": "event",
-      "emoji": "🎪",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzclpMcUlWejdlcUZqV2FQTlpYaW9wSGNESGc3NDZ4dTRJY0hCRExLbHRJX1JpVUdPR2xwU3NjZkM1YThmOTlaSklIelBQbm5fZFZlTg?oc=5",
-      "sure": true
-    },
-    {
-      "id": "f95a67c06353",
-      "title": "チカク、原田悦子・筑波大学名誉教授と高齢者の「スマホリタイア」共同研究を開始",
-      "source": "ASCII.jp",
-      "date": "2026-11-26T15:42",
-      "city": [
-        "tsukuba"
-      ],
-      "category": "kids",
-      "emoji": "🧒",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02ZHo5MkNhRjREVUQybFpSREQ5V3lkMldQakVGVGxQWUlhSGdrQWhBVnZQVDNMeGdMZGVmNU1SdWZyMnNPZnlKSGNiNDE5UnZzWVpPSg?oc=5",
-      "sure": false
-    },
-    {
-      "id": "f306545b122f",
-      "title": "冬は演奏会へ！（のん）",
-      "source": "取手市",
-      "date": "2026-11-26T15:01",
-      "city": [
-        "kinko"
-      ],
-      "category": "event",
-      "emoji": "🎪",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VcjJtWjlYSVJSOXR2SkU2QTNKX1pJWXZRaGFvR01YUWMtOUROTXlzRHpBRlBQU3VZVDJ6ckNyS1FwaE9qV2hGN1dJZ1dxZGlmSEp6TUxldFRqUWd3bGpOamd2NEI4S21YY0FZY3NTODAyLXM?oc=5",
-      "sure": false
     },
     {
       "id": "0f814d6a8d07",
@@ -2965,94 +2987,6 @@
       "category": "ibaraki",
       "emoji": "🗾",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jYWN4ZlFvWTlISVVOdmZvMk5VVEFnV21TdW5fSFpJXzB2VTRDZGREdjd4S0ZuOWp2czE0TjdpOUVPMld5ZGJjWkh1cHdZcTNueEZ5dEQwRVpGRzJfLXJpbVp4NDRmT1ZzTldheENuZlY1Zi1hT1hJ?oc=5",
-      "sure": true
-    },
-    {
-      "id": "ba9c8dddcadd",
-      "title": "茨城県の最低賃金は1,136円（2026年10月18日〜）｜65歳以上も同じ、月給チェック・年収の目安、近隣県との比較",
-      "source": "寺田税理士・社会保険労務士事務所",
-      "date": "2026-11-22T17:00",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aenJBd3Q2eWRycm9kZ0N2NWZ4Smo5ejc1MnVxOTBURG0tLXFIYTYyMl9Tenl0WFdaNDdpZ1RGTFF2YnV3eUdWaFVCRy1QRzZoZGxXTQ?oc=5",
-      "sure": true
-    },
-    {
-      "id": "153c1f8c5020",
-      "title": "【アパマンショップ】茨城県ひたちなか市に2店舗、11月22日（日）同日オープン",
-      "source": "水戸経済新聞",
-      "date": "2026-11-22T16:30",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGQXB2Tjh4bXRuR2pDdEszdVBGLTFaSkk4OUpVbnFtOV9ZNjFsSjNxTnpIcmVVNHpMbkpOcjBrQWdHT2pfMlgzRlp5c3kwOVc2?oc=5",
-      "sure": true
-    },
-    {
-      "id": "c6f70dc6efbb",
-      "title": "茨城県の過去の天気(アメダス・日照時間・2026年11月)",
-      "source": "tenki.jp",
-      "date": "2026-11-22T15:31",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aQjdnWDN6VVcyMWVkX0ltUzF5M1RLRWswMWdwSmgyeXpaQUtlRk9MdkxadXJweEZjYzdJSjhTTzhnNWh1MnlySXVZV2RjR0xvUjlNWWUxd1FMNzd3TWhWcw?oc=5",
-      "sure": true
-    },
-    {
-      "id": "7e02aad842cc",
-      "title": "スーパーの外壁に89歳運転の車が衝突 客など3人けが 茨城・下妻市（テレビ朝日系（ANN））",
-      "source": "Yahoo!ニュース",
-      "date": "2026-11-22T14:43",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zc1pHTTVOeWNYeTMyWW9YV2tQMTZiaEZ4bjFBMTJreE1UUVFqU21JdVZ6clo2U1l6dUtFdFgxbUM5cUZaOGFlSlJuZUttcGNDYV9OcWd3T25GbnJUUVJrU29MTzlaRWRGXy1Vdk1QQTcxbjJuY2FzeXN1VEw0bEk?oc=5",
-      "sure": true
-    },
-    {
-      "id": "7d96d518f53c",
-      "title": "アンコール放送 茨城県スペシャル!",
-      "source": "NHK",
-      "date": "2026-11-22T12:15",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jZWFWZi1NS1NDejFjWncwM2FYUGxacHlORXc2YV84NlpVdjlCR0NlNlZsaUc1eTBXdFVNZlRQWU5HRlFPcDRuVWFyandGSm1TU3JiZzBzOFpJb0hHRHNDWnMwV3dZUk5pYWMtaFdYb3NfZVU?oc=5",
-      "sure": true
-    },
-    {
-      "id": "2fb30ab69fef",
-      "title": "【速報】関東で地震 M2.7 震源は茨城県南部",
-      "source": "Yahoo!ニュース",
-      "date": "2026-11-22T11:58",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWFpYbElyd1pqLXVhTGgwLVl4cjgwRmtiSUl1dVlrbnRIOHA5cS1uQ2hKXzU2S3JqbXd0UDJnVXZtazlMREdNRnM4VEZUTFRDcnNRTDRKVER3VnJPRzQ2LWVzcHhLOGVVal9CTG5EZ0hwaldJUFpGOENsMU1XYWYyelg3M3RQZXo3YjN4WXl3?oc=5",
-      "sure": true
-    },
-    {
-      "id": "696d7bc50ae6",
-      "title": "【速報】関東で地震 Ｍ2.7 震源は茨城県南部 地震が及んだ地域人口3万人",
-      "source": "千葉日報オンライン",
-      "date": "2026-11-22T11:39",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42ZG1Bd0lGVUpDYnpLcXRnMlkwajlCOWFiMnVvRTg4VmlGVnJncmdmMENVSVA4WnFab0UtTHMxTDR3d01iTVNMdmUwaUxWU3gxWFF6bEdzNFY?oc=5",
-      "sure": true
-    },
-    {
-      "id": "255ff88d72fb",
-      "title": "【5組10名限定】茨城県近代美術館「中西夏之 緩やかにみつめるためにいつまでも佇む、装置」招待券プレゼント 〆切は11月29日(日)",
-      "source": "美術展ナビ",
-      "date": "2026-11-22T10:55",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zOWxIYkIwV3NxM3BsRl9DRW1RUmRGcWJmR2hQaG42RzdTM2hIMTlxNmNhZlVlZzllbTlRekszdVBuWHRaYm5RMW0tUHVmZEl1a2tqU0VMRlIyUEpJMXU5VWJ0WkRaWDJ3OGxjeVQydU1FLTU2Z1E?oc=5",
       "sure": true
     }
   ]
