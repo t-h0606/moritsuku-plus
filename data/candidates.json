@@ -1,7 +1,72 @@
 {
-  "updated": "2026-12-18T09:10",
-  "count": 208,
+  "updated": "2026-12-18T18:07",
+  "count": 205,
   "candidates": [
+    {
+      "id": "6269d6b14724",
+      "title": "つくばデータセンター問題　市「三者協議会」　準備会を21日に開催へ",
+      "source": "LuckyFM 茨城放送",
+      "date": "2026-12-18T17:52",
+      "city": [
+        "tsukuba"
+      ],
+      "category": "event",
+      "emoji": "🎪",
+      "url": "https://lucky-ibaraki.com/news_list/878008/",
+      "sure": true
+    },
+    {
+      "id": "f3ead7400f7c",
+      "title": "TX延伸のメリットまとめ　市長に報告書提出　土浦市議会特別委",
+      "source": "NEWSつくば",
+      "date": "2026-12-18T17:33",
+      "city": [
+        "kinko"
+      ],
+      "category": "news",
+      "emoji": "📰",
+      "url": "https://newstsukuba.jp/63584/18/12/",
+      "sure": true
+    },
+    {
+      "id": "8e460c53f35b",
+      "title": "つくば市生活保護不適切処理　市議会全員協議会で市側を追及",
+      "source": "LuckyFM 茨城放送",
+      "date": "2026-12-18T17:27",
+      "city": [
+        "tsukuba"
+      ],
+      "category": "news",
+      "emoji": "📰",
+      "url": "https://lucky-ibaraki.com/news_list/878092/",
+      "sure": true
+    },
+    {
+      "id": "7e0e97132ae9",
+      "title": "つくば市議会　データセンター中止決議否決　三者協定など求める請願は可決",
+      "source": "LuckyFM 茨城放送",
+      "date": "2026-12-18T17:16",
+      "city": [
+        "tsukuba"
+      ],
+      "category": "news",
+      "emoji": "📰",
+      "url": "https://lucky-ibaraki.com/news_list/877965/",
+      "sure": true
+    },
+    {
+      "id": "2e7c60b475b3",
+      "title": "T.S BUILにイルミネーション　つくば駅前",
+      "source": "NEWSつくば",
+      "date": "2026-12-18T09:48",
+      "city": [
+        "tsukuba"
+      ],
+      "category": "news",
+      "emoji": "📰",
+      "url": "https://newstsukuba.jp/63577/18/12/",
+      "sure": true
+    },
     {
       "id": "69e3a32035fc",
       "title": "【大宮駅西口】「サブウェイ 大宮ソニックシティ前店」が2027年1月下旬オープン予定！大宮サクラスクエアモールに出店へ",
@@ -133,7 +198,7 @@
     },
     {
       "id": "5758332d0fe3",
-      "title": "HEART花火2027 三浦春馬さんに想いを届けたい in 土浦 - クラウドファンディング",
+      "title": "HEART花火2027 三浦春馬さんに想いを届けたい in 土浦",
       "source": "クラウドファンディング - READYFOR",
       "date": "2026-12-18T01:01",
       "city": [
@@ -2106,71 +2171,6 @@
       "sure": true
     },
     {
-      "id": "a76d2e403024",
-      "title": "牛久シャトー、2027年1月22日に新ビジョン発表会",
-      "source": "Dellows News",
-      "date": "2026-12-15T15:44",
-      "city": [
-        "kinko"
-      ],
-      "category": "event",
-      "emoji": "🎪",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9qRTVtQkJLZE4xejNxTjEwcC1lUXk5eVRfczg4cjh2UWxqTDFfYklMRUJHRXFjZVAwVjBuUkRvbC1hLW9CM0Nz?oc=5",
-      "sure": true
-    },
-    {
-      "id": "e1d766f935a2",
-      "title": "【当選報告】茨城県議会議員選挙（つくば市選挙区）",
-      "source": "選挙ドットコム",
-      "date": "2026-12-15T15:40",
-      "city": [
-        "tsukuba"
-      ],
-      "category": "news",
-      "emoji": "📰",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzMGdxUnZ1U09uR1VaOVh5TzdDcXZoSW45UGZPUHh0ZmVZREpQM0ZPVnF4OGI0NHRnZVUxZDZYVHFnYk54ckVoRmctUk1iSjQxVHp1bEFNUTYyRkI1eGJN?oc=5",
-      "sure": true
-    },
-    {
-      "id": "995e0860bc3a",
-      "title": "ヤクルト・古賀優大が保留…選手会長として「チームがいい方向に向かうように」新2軍施設に関する話し合いの時間足りず",
-      "source": "ｄメニューニュース",
-      "date": "2026-12-15T15:36",
-      "city": [
-        "moriya"
-      ],
-      "category": "news",
-      "emoji": "📰",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRzI5eUNvVzV2aEUzWDZmMDZaQlNqOENLSHNaOENMYmhuY25xaml2SmNNY1RGQ0VKVzk2YTF2b0JjdHQ5ck40ZHpxeS01c0dhS0pObmpxak9HbWhlbUpYTHVfMmtDdlJBNmRVS1ctUzljT1BhTlhVdnlQMVlFMDM5UWFFR1Q5bnoxNVRxeVNyb0RFdGRZQUllUG9LLS1jdkdEUnpmMlBCekNydmFP0gGyAUFVX3lxTE5UV3dBWXcyX2FmTGJDaHU4NFREa01jR2s4MFlmUHA4Sm95X3BSMVRDS2R0UXI0Sm5LNElrSEYzeGZKZF9zSTNkS2JmRGlPWWFsVWl3RmxKbmRTYm5RNDJSU2lLckZqbF9PbXlxQ1JRTzJOM1BXR3N5X0VEdWNMbFEtYWFWTW95QlBMb3pfOUhiclpNLUdQMEotT1dEeEZnTjUzV0FPc0lTTkRVTTRjbm9EQlE?oc=5",
-      "sure": false
-    },
-    {
-      "id": "788948328d4e",
-      "title": "【ヤクルト】古賀優大がサインを保留「選手会の立場として話し合いたい」 契約更改",
-      "source": "au Webポータル",
-      "date": "2026-12-15T15:27",
-      "city": [
-        "moriya"
-      ],
-      "category": "news",
-      "emoji": "📰",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EZnBTVFkyQ19McTYxaExUY2k5b3VaMHdReGllbGdSNFkwQXJKc3Q3X0s1ZGhwbzYybjhaR285WklHRGhjX1Z3Njk4V2lyN18wakRrOGstYXczTlh4T3JEeE1YbTF5TzVCU0JTNlJn?oc=5",
-      "sure": false
-    },
-    {
-      "id": "5b9e59cdfe1e",
-      "title": "麺処兼久 (@men_kanehisa) on X",
-      "source": "Howl.Link",
-      "date": "2026-12-15T15:26",
-      "city": [
-        "tsukuba"
-      ],
-      "category": "event",
-      "emoji": "🎪",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBuNnhJcHBhSnZhSGJ0SXgzRnRwM2g2ZnFKYlowMVVCbDhWYkFGX2JyamxnaWJYQ09yQk5j?oc=5",
-      "sure": false
-    },
-    {
       "id": "dc42529dd3b3",
       "title": "茨城県の今日のアメダスの記録(12月15日)",
       "source": "tenki.jp",
@@ -2579,39 +2579,6 @@
       "category": "ibaraki",
       "emoji": "🗾",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcTBtNXpNeENQNWpEWlk1LUhMdEpqQ25YWHhSUXpoa1c3bHZZS05OZ0puRHhBMndEdU1kZ05WV3JvbzZrU3llcmdUS21yWGh5UFdmaDRuTl9mWjFjcUd5ZVpFYnpZeW1WU2JSb0JGQzQ3d1otVXE1Uk5nSVduSWxsT2J6U3NnWHJtMDVfY3pB?oc=5",
-      "sure": true
-    },
-    {
-      "id": "0667718bf3c6",
-      "title": "茨城県の過去のアメダス実況(2026年12月11日)(積雪深)",
-      "source": "tenki.jp",
-      "date": "2026-12-11T17:00",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yTzVuZG5GY1FoWFRQNzJ4UlR3VGJhcFY2bTJ5d2dHRnFnM292Y1lXMGVqVDI0anhZT2NSSGYzcXhobzZUQ1FXX3U3ZEpPaGFEZGtPcXR1WExWMjJtOFB6VGlVbFg?oc=5",
-      "sure": true
-    },
-    {
-      "id": "11b5a8214786",
-      "title": "命を守る個別避難計画、茨城県内自治体で「格差」 県の支援が不可欠 [茨城県]",
-      "source": "朝日新聞",
-      "date": "2026-12-11T16:30",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vWWNvUWkzR3FpZGliNm9PS29wNXFMQWt4Z0xrZEhDQVltVWJFZUhWSDItOGF1N1lWUWdsajZaMDFfNkE1dXFkTV81aWhYaV80eEpzN2lWMzh4c1FmOXF1UUdZUTdnZXc?oc=5",
-      "sure": true
-    },
-    {
-      "id": "9e37153203bb",
-      "title": "茨城県の過去の天気(実況天気・2026年12月10日)",
-      "source": "tenki.jp",
-      "date": "2026-12-11T09:34",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54dzNqb1hCbWZBb2ZOY20tMHRjZHVJbV9vN0RKTEN3bTgtWTFxWUVFQV94ejhCU2dHbHZpUTRPaHI0b0lQNTNfSUZ3aEY4bjBTN0xpSUpYNlRUdw?oc=5",
       "sure": true
     }
   ]
