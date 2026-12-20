@@ -1,7 +1,57 @@
 {
-  "updated": "2026-12-20T17:58",
-  "count": 203,
+  "updated": "2026-12-21T00:10",
+  "count": 202,
   "candidates": [
+    {
+      "id": "a97940760efb",
+      "title": "筑波山に初雪",
+      "source": "NEWSつくば",
+      "date": "2026-12-20T21:32",
+      "city": [
+        "tsukuba"
+      ],
+      "category": "news",
+      "emoji": "📰",
+      "url": "https://newstsukuba.jp/63604/20/12/",
+      "sure": false
+    },
+    {
+      "id": "44e74b5a57c7",
+      "title": "飾る、持ち歩く。8種の天然石かぼちゃ形と日本製本革キーカバー",
+      "source": "CAMPFIRE (キャンプファイヤー)",
+      "date": "2026-12-20T20:33",
+      "city": [
+        "moriya"
+      ],
+      "category": "news",
+      "emoji": "📰",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yUEhyUXZRalpZdHZPMXY2UzJNM1Fpdlp6WTBuY2FLM056RGxsNEd1Q0xmTlRoa0tnb3FqbTBEZnE5RkNtcHhtLWR1Y25NcThKM3BidQ?oc=5",
+      "sure": false
+    },
+    {
+      "id": "e81d5360aadb",
+      "title": "茨城県内で雪やみぞれ ２１日にかけて大雪の可能性も 交通障害や路面凍結注意",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-20T19:18",
+      "city": [],
+      "category": "ibaraki",
+      "emoji": "🗾",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3a2hRZGFmWWFMbFlUUzBNQ2FsV19pcEpJWlBBR3dRZkhjWkdRZ3pVT2RMZHExNUEtU2Z1Y0JjbFNxWVNaTm91RmRZT3ZCbFA2d1p6NzE5b1RURFV5cS1tVGJ4QW9YVjJ3TkVFYi1CaUlOalZPSVBqSmVnUDhlV0U?oc=5",
+      "sure": true
+    },
+    {
+      "id": "3d8115c0ce27",
+      "title": "【広島】東浜巨、初沖縄キャンプ心待ち「年齢重ねてきているので暖かい所でできるのはメリット」",
+      "source": "日刊スポーツ",
+      "date": "2026-12-20T17:57",
+      "city": [
+        "moriya"
+      ],
+      "category": "event",
+      "emoji": "🎪",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOEI4SHE4SWI5SGhrQXhnZGtNN3BHMG8tanc1eVlFRVRuVkd0WTJldHhQT0Fvc3czOHVOZkl6TzlEZ2Z0OWJUclRKc3FNNU5PTUJlWFlfOXF1UnhMa0E4b1p0Y28xWU5wZVNBU0gwUVhLUnkySzZnX3RZbkZWa2hqaHRsMElFQi1seVZrTlVnQQ?oc=5",
+      "sure": false
+    },
     {
       "id": "8b9bea2c50fc",
       "title": "もりもりTV感謝祭2026",
@@ -50,6 +100,17 @@
       "category": "news",
       "emoji": "📰",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcVY5ZXhUb29HNlczTlVEX0tydUdfWm5HSFNyRGlfNWxKY3VmNlNXUHozQWJSUG1iZHN2QzM5Mjg4VnpqWHU1UHNoaGR4NlRYQlYxc05fTHV6azd6ZUxuZ2R0Y2V3OHdhS3BacGRYd1Y2aFU5MXRrNXV4RGo3bzAzemlZdGFJbUFLNE5vM3hwbjQ2SGlYNTFxVE9lZVTSAaIBQVVfeXFMTzZhNE05eTlYdnB5QXRqdGZteTREWldxZEZkV1VEVGozTjRGR0tvZkRGMlNFem9nS0ZoZEtORHFMRkRWSEhJYVRad09GYnM5cnlBNURlMDRNYm4tVlBnYmFGcHdsYlc1eG43cVpJY2hsbUNISmFNMmVFSF9vZFQ2dU9ZNVRvbHdTLWtfUHFhNzVnRnI4MDI5SEpDMXV4OFdtY0Jn?oc=5",
+      "sure": true
+    },
+    {
+      "id": "c779e16ccabb",
+      "title": "第102回天皇杯・第93回皇后杯 全日本バスケットボール選手権大会",
+      "source": "公益財団法人日本バスケットボール協会",
+      "date": "2026-12-20T09:41",
+      "city": [],
+      "category": "ibaraki",
+      "emoji": "🗾",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RNDR4UlhCbUVRSk1ZZWswMlpEd0RGVmNzb2g1aHlNUXVoNGtSNW50T2dPNmpIS1NCZk5EOC1wQnVhWkZGOUpnOE1ITWIwR21kTFQ4NEI1RWI4LXZiOGw1VWdrdzRQaUhXRWFZ?oc=5",
       "sure": true
     },
     {
@@ -116,6 +177,19 @@
       "emoji": "🍜",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLVVLNjVzSHJsYVJTcThDa3VKOG82V01Udi0yLXowN3VtYkVHaU9rYVhQekpjTklCNkJydTdDSGw4WWVJWGRmdlRzZ3dra1daSVRaWHEzZkY0X0owZUpCYUM0T3FpdjZwMjhOX1RhY1ZZZVo2U09lSUM3NUdiSjNoZjZR?oc=5",
       "sure": false
+    },
+    {
+      "id": "04e8e2bb9b46",
+      "title": "“干し芋”メリーゴーランドも登場!?BEB5土浦 by 星野リゾートでサツマイモ好き訪問必至の「ほしいもコレクション」開催中",
+      "source": "ウォーカープラス",
+      "date": "2026-12-20T08:29",
+      "city": [
+        "kinko"
+      ],
+      "category": "event",
+      "emoji": "🎪",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HVmhqTE9oa1ZpRkEyX3d4VDNUMmtTMFNjNnZrTmRYVkpZTS16SWRPaEo4c2R6aWNNRUUyMHdFOWlSa1hKSVNnUVJrZS1TOGZNc0NqQ2dn0gFbQVVfeXFMTmExQTRnUExmNlVlaEo1REsya0ZXZFJ6WTMwcWIxdDJEaUQ3R0MyTlktazJGLUhJTnJteFR6T2lfajljTXdnZHZjU1BmZTZWcFp3R05tY1V4YjRFVQ?oc=5",
+      "sure": true
     },
     {
       "id": "13bf74a037a3",
@@ -438,6 +512,17 @@
       "sure": false
     },
     {
+      "id": "03563a8d64e1",
+      "title": "茨城県の雨雲レーダー(過去)",
+      "source": "tenki.jp",
+      "date": "2026-12-19T09:24",
+      "city": [],
+      "category": "ibaraki",
+      "emoji": "🗾",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wWF9kcjRkNkpMZVpXc3VoalFpaGc1c0JpYmt3V3pLWmJzWkJvM0JZMzlOanB1UmlrWkx4Q21nYnJOOGZZbWo2cUtUV0JXQQ?oc=5",
+      "sure": true
+    },
+    {
       "id": "4c1f84ed0139",
       "title": "デューン 砂の惑星PART3 イオンシネマ守谷(守谷) の上映時間・上映スケジュール",
       "source": "MOVIE WALKER PRESS",
@@ -680,6 +765,19 @@
       "sure": true
     },
     {
+      "id": "e41537ac3088",
+      "title": "北海道東方沖の地震で東京や神奈川でも揺れ観測 関東地方各地域の震度一覧、12月18日夜",
+      "source": "福井新聞社",
+      "date": "2026-12-18T22:30",
+      "city": [
+        "tsukubamirai"
+      ],
+      "category": "news",
+      "emoji": "📰",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lcG5iLTFVczRBcjdRaDJZR0c0dWVleU9WZV9TTXpRa0duM0t0WlJldjNJU2RRNUw4V0dVUExoUGF2Z3ZTTnlBelZDcnZQcnk3cHpZTGc5aG0wVXdyOHc?oc=5",
+      "sure": false
+    },
+    {
       "id": "e70a81d8fda9",
       "title": "2026年12月18日 22時10分発表 北海道東方沖 深さ 約40km 最大震度5強",
       "source": "読売新聞",
@@ -703,6 +801,19 @@
       "category": "news",
       "emoji": "📰",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPalRFdEJDMEFzUDNOMGRNVkdBLWVxQ0NuZXBGbFFPSVRtUEt3WHRWS3JTeTFXSmxITzM3ckh4LWtqbXlQdzQxdGVDRjhrQTdjQXJLR0VwNTFRcDlIbUM3OHA4MmZiM1V3clN1bHVZMnJ6ZDhNWlZxVWxmYkx0bE9yTmQzZ21QQm8?oc=5",
+      "sure": false
+    },
+    {
+      "id": "455471723fc3",
+      "title": "震度5強 北海道東方沖 2026年12月18日21:55ごろ 地震詳細",
+      "source": "TBS NEWS DIG",
+      "date": "2026-12-18T22:00",
+      "city": [
+        "tsukubamirai"
+      ],
+      "category": "news",
+      "emoji": "📰",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNHBad2tsWDhFbngzeWdSZzI3TThzXzV4R3I1RS1aWWhhLXRpU25jOElNbkpjSzkzcTF0SXBaX1R5NF9FZ3BDeDhCQVdOcmtzVm5jZnRKYUNwTTlKWTIzaGFqNHpPUVFDZEotbnl1cnUzbFVudFFvaUx1UUtrZ2VFUUN3?oc=5",
       "sure": false
     },
     {
@@ -1501,6 +1612,17 @@
       "sure": true
     },
     {
+      "id": "09333c892af6",
+      "title": "茨城県の過去のアメダス実況(2026年12月17日)(積雪深)",
+      "source": "tenki.jp",
+      "date": "2026-12-18T05:25",
+      "city": [],
+      "category": "ibaraki",
+      "emoji": "🗾",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JUmRENXh3MlBjWUxzV2tnQWFqeW1jdHctcm1GS0VnUzQ4V1NaVDdXSmg1LXNCdkNpdkNYZmlFNXhYQkZSRlJrVnU2WXBRblN3NVNsSHNxblczOUxFT2dXRlVPRTQ?oc=5",
+      "sure": true
+    },
+    {
       "id": "4662ba6684c5",
       "title": "つくばの風土をワインで知る ホテル日航つくば「つくばワイン交流会」(茨城県)の情報",
       "source": "ウォーカープラス",
@@ -1555,7 +1677,7 @@
     },
     {
       "id": "0c92ac3838a8",
-      "title": "【画像】アジアンタイムリゾート隠れ屋「50歳以上限定、牛久シャトー1,000円分利用券付プラン」｜アーリーチェックインと部屋食の常陸牛・あんこう鍋 3/10 - ライブドアニュース",
+      "title": "【画像】アジアンタイムリゾート隠れ屋「50歳以上限定、牛久シャトー1,000円分利用券付プラン」｜アーリーチェックインと部屋食の常陸牛・あんこう鍋 3/10",
       "source": "ライブドアニュース",
       "date": "2026-12-18T03:02",
       "city": [
@@ -2092,84 +2214,6 @@
       "sure": true
     },
     {
-      "id": "90dbdfc9ca1c",
-      "title": "震度＝気象庁発表（１７日１４時４８分）震度順・市区町村別 ：地震",
-      "source": "沖縄タイムス社",
-      "date": "2026-12-17T14:48",
-      "city": [
-        "moriya"
-      ],
-      "category": "news",
-      "emoji": "📰",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GZW5aSlItQmwtUlBweGdCb0lDVktiS2NONXRUSXBjNHJPSE9NVXlYNFZLeW5Pb3F3QjJUX3hSUXZjSlhCYlQ0VXN6M005Ml9ZWW5kYmQyNFNDN1RjSVE?oc=5",
-      "sure": false
-    },
-    {
-      "id": "7bbf878578c9",
-      "title": "震度2 茨城県北部 2026年12月17日14:46ごろ 地震詳細 | MBSニュース | 関西の最新ニュースを分かりやすく。",
-      "source": "TBS NEWS DIG",
-      "date": "2026-12-17T14:46",
-      "city": [
-        "moriya"
-      ],
-      "category": "news",
-      "emoji": "📰",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM1BKRGFwMDZiYnhscU1ZWHhfOFhqVXVvbzI2cHhJTFhEb0F2eDJELUlzZ2VaVjJCQTZqUlpTcXo1UzRHRTcxZWNZMFBiVDJBREZkWFBjdFdiZE5ENlNVUmJtWDFGQWZQdGpCWVdGTTIzSWoweWhoT0w3X0h1emtESlEtbG02SlU?oc=5",
-      "sure": true
-    },
-    {
-      "id": "d2fa49f22dc9",
-      "title": "株式会社ミライト・ワンと首都圏新都市鉄道株式会社によるつくばエクスプレス沿線光ケーブル賃貸事業の本格展開について",
-      "source": "PR TIMES",
-      "date": "2026-12-17T14:00",
-      "city": [
-        "tsukuba"
-      ],
-      "category": "gourmet",
-      "emoji": "🍜",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fWVZIN3VKX2ZvTk1idjNIVy1YRXNIVUJYTEdNejBESkxvbHFPQnN4azJ0b0hNdVVBS1duVDNPbVB4eTVHYXJLc29zY2pYeGlaQVByank4UnA4c3lsY0NMQmpRazNzeXRHLVlF?oc=5",
-      "sure": true
-    },
-    {
-      "id": "d27086bc8baf",
-      "title": "震度2 茨城県北部 2026年12月17日14:46ごろ 地震詳細 | 山梨のニュース | ＵＴＹテレビ山梨",
-      "source": "TBS NEWS DIG",
-      "date": "2026-12-17T13:54",
-      "city": [
-        "moriya"
-      ],
-      "category": "news",
-      "emoji": "📰",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd2J2SUFJLVhUOUE4bnQ3Wnh0cWtDSDRPS3J6SldzMU1oZ2ZsT3FZTHEtRHUtb0d1R2Nucl9ZRVVSQUV4QWNYRnY3dWJndWxRVjZweDk5ZFNlTkZwaTJtRVdDMlo5QkVpaGxSMmtCVmEyT0pWVGRSRGQ1MVgwbUhFS2lPLWJHVHc?oc=5",
-      "sure": true
-    },
-    {
-      "id": "49116e4e4df9",
-      "title": "「サン宝石フェア」埼玉県熊谷市で...｜Release No.3139387｜eltha（エルザ）",
-      "source": "eltha",
-      "date": "2026-12-17T13:47",
-      "city": [
-        "tsukuba"
-      ],
-      "category": "event",
-      "emoji": "🎪",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPcXZUcmlib2ludEdXbm80M2d4VDQ5TkdBUHR6RFpiYlpBdHlNTGNTV0VvQ3dEZjFvYXQzaV9CWjg5bFJCRXdVaFZfdVBrbF84RHkzLXE5OFRfU1VpSnc?oc=5",
-      "sure": false
-    },
-    {
-      "id": "6bd67fe4ad27",
-      "title": "浅草寺徒歩１分「KOKO HOTEL Residence 浅草二天門」2026年12月17日（木）グランドオープン",
-      "source": "ニコニコニュース",
-      "date": "2026-12-17T13:15",
-      "city": [
-        "tsukuba"
-      ],
-      "category": "gourmet",
-      "emoji": "🍜",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wQ3pBTVk0NFBmN0ZIY1p4SG1jbHlMN0pEODIydmJiTU5ic3VEMmpITHhPSF9yaWxKVmZLUjNGa3ZGZDdzQ2hZTFdPSG5QMVBDMHQ0aURYV3V6dzE0cEJ3YVVFMzJHdERjY0RMWnFXVnhrSWZtb0FEU2pKcw?oc=5",
-      "sure": false
-    },
-    {
       "id": "75fcb802f974",
       "title": "いばらき冬の味覚特集2026",
       "source": "www.pref.ibaraki.jp",
@@ -2233,6 +2277,17 @@
       "category": "ibaraki",
       "emoji": "🗾",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sazJlZWxEM3U1UGVOZm1mQ0xlVHpfT3MwQmpYTGJGUXhzTnlLRTVwMG1QellCMkJ2R1ptalBFUmRQOTljTVdZdkh6MnBnRmxwNkhCeU1n?oc=5",
+      "sure": true
+    },
+    {
+      "id": "fcad16035e74",
+      "title": "茨城県で最大震度1の地震 茨城県・神栖市（TBS NEWS DIG Powered by JNN）",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-16T18:19",
+      "city": [],
+      "category": "ibaraki",
+      "emoji": "🗾",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQNm80UUxrUW9SRXlBeFhiM1I1QVVpbkJmeWhfZjJPWFFXMzg4RXFqTUkwekhKLVE4UzlIWDdwazFRSVQycE1ZQVJpM3U0UFZ1UjRFdmhDS2prUVhJRWdtMFVwM0RSYWhDbHFQVVdwUWhUZ2daSC02WlFyYVlEOU0?oc=5",
       "sure": true
     },
     {
@@ -2480,74 +2535,6 @@
       "category": "ibaraki",
       "emoji": "🗾",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91eUx6WkxYbXlLNjNIZ2RCYjNoRUlpT0w4U0JNeHhCVHFjTVJoYW5nMl9aUEh0eDBvNmUwR3ZVNlhKcExObmFnb1dVbXh1eVZMRm1STnZyS1NnTDVJQ202QkxGa0F4Q0k?oc=5",
-      "sure": true
-    },
-    {
-      "id": "39b543fb6377",
-      "title": "茨城県議選、立憲が議席失う 落選の県連代表「役割果たせず残念」 [茨城県]",
-      "source": "朝日新聞",
-      "date": "2026-12-13T23:40",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sRUhSOFl1VER6SVB5ckUyMUphbzJyLXRqY0hXeVRrbVM4LWp3YUI3RTE4Qk94NlMzSlI4TWZTeUNQN1JsU0Q2aWw3RnhzOGRwT0hRS05YTHNMUy03ODJSU0plSThldlU?oc=5",
-      "sure": true
-    },
-    {
-      "id": "6a81abc59ba4",
-      "title": "参政党が茨城県議選で2議席獲得 県の外国人政策を批判 [茨城県]",
-      "source": "朝日新聞",
-      "date": "2026-12-13T22:40",
-      "city": [
-        "tsukuba"
-      ],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nNWVVeUVUbDFId3ZaekJfdDZaaUZxVEtKdTRvYUFJTGxLcUdSOUlqZno3LVc4Zjl0U2NNOXJWdlBUY2xrSmhYQ2pYTlNpRncxdzhseU9QMU1vci1hZnRSMFZYczFfQkk?oc=5",
-      "sure": true
-    },
-    {
-      "id": "faffcd9cde0e",
-      "title": "29歳新顔が初当選、4年越し父の雪辱果たす 茨城県議選常陸大宮市 [茨城県]",
-      "source": "朝日新聞",
-      "date": "2026-12-13T21:34",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VcWZHZ2RpdDBrQ2lDdWNwdHhoMzhSVWNjaUFhYWgtV2NiTzdoaEhZZ0hlR3otS2xHQUJUNWtIUHphYlYtLUFick8yOFNZdndsS29uWWVjdW1HRGhlZlFMZ2hUbktOZ0k?oc=5",
-      "sure": true
-    },
-    {
-      "id": "6ca10be7f89b",
-      "title": "茨城県議会議員一般選挙【開票状況・開票確定】",
-      "source": "筑西市",
-      "date": "2026-12-13T21:03",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83Qlk5OGM2N3R3cGlPMWg2bmFOZEJJeXZTU2xDMU1aSWUwMVFMWDNEeUc3TW02Zkw0dTZJdURzRnFkTzY4dERWajliU2JNNUhHNEM4YWxPZnN2OE1PdkhQSDEwMUp0ZXZXZDVTZVdnSkxhUDR4V0txek5MaG4zNVk?oc=5",
-      "sure": true
-    },
-    {
-      "id": "df4c738832eb",
-      "title": "茨城県議選の投票率、午後6時時点で19.80% 統一選前哨戦 [茨城県]",
-      "source": "朝日新聞",
-      "date": "2026-12-13T18:30",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxV1JUZlNyRnBhMWdzOEhDUzRKa3RSZXZmTGFFUW9ORVY5VVJDc3lETVdiRFQ5SFdoTHJFcVp0N2V4TENmeVJEeXF2MmZBQTdfdG4yTTAzWUdiQ0h6YVdjZUpUdUFHUDA?oc=5",
-      "sure": true
-    },
-    {
-      "id": "ab8fd1aad7f7",
-      "title": "茨城県の今日のアメダスの記録(12月13日)",
-      "source": "tenki.jp",
-      "date": "2026-12-13T18:26",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5YlJnUDJhUUJHUk9zTkdtZVlILXgxREVRaUw0QzBoenUwbXZMTlZpaW5FRVVLRTNQQTE3dDc5QzRTbTVJQ29LazFkZW1JQQ?oc=5",
       "sure": true
     }
   ]
