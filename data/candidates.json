@@ -1,7 +1,171 @@
 {
-  "updated": "2027-01-01T19:39",
+  "updated": "2027-01-02T10:48",
   "count": 204,
   "candidates": [
+    {
+      "id": "63ddf62884d1",
+      "title": "【板橋区】新春の音楽を楽しもう！「煌めき新春コンサート2027」が安養院 瑠璃光堂で開催されます♪",
+      "source": "Howl.link",
+      "date": "2027-01-02T09:43",
+      "city": [
+        "tsukuba"
+      ],
+      "category": "event",
+      "emoji": "🎪",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1KY202TUZfbDBHRU51NWY0cy1DWkxxWVFFeGtJeWY3XzQtWk1zMjBoYVRUQVVVbU4zdFB3?oc=5",
+      "sure": false
+    },
+    {
+      "id": "72b93d7ea7a8",
+      "title": "【京都市下京区】12月26日に「Speak Art Gallery & Coffee」がオープンしていました。",
+      "source": "Howl.link",
+      "date": "2027-01-02T08:00",
+      "city": [
+        "kinko"
+      ],
+      "category": "gourmet",
+      "emoji": "🍜",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBYU3VqVDBMdU5vOVJ1eXdiQUxnNnRRUGc4MXE2ZHJkbTgxc3JSSklkQlBqSndHS0JFMDdz?oc=5",
+      "sure": false
+    },
+    {
+      "id": "38423bf2e56c",
+      "title": "【つくば市】昨年(2026年)年末に「豚ストロンガー」という気になるラーメンのお店がオープンしていました…！",
+      "source": "号外NET",
+      "date": "2027-01-02T07:38",
+      "city": [
+        "tsukuba"
+      ],
+      "category": "gourmet",
+      "emoji": "🍜",
+      "url": "https://tsukuba.goguynet.jp/2027/01/02/buta-stornger/",
+      "sure": true
+    },
+    {
+      "id": "746e0c29135d",
+      "title": "【西東京市】長いもやのりのキムチも!ひばりが丘PARCOに「天平キムチ」が1月4日(月)まで期間限定オープンされています。",
+      "source": "Howl.link",
+      "date": "2027-01-02T07:02",
+      "city": [
+        "tsukuba",
+        "kinko"
+      ],
+      "category": "gourmet",
+      "emoji": "🍜",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3WjZJZkVfZV93LVpZLVlxb2lCTlkzQlg5S1NIRzl3amdueEhvUDRZVm1OS2xmOE9QM0ZV?oc=5",
+      "sure": false
+    },
+    {
+      "id": "271db6e00a86",
+      "title": "【土浦市】新年の初笑いは小島よしおさんと！上高津のイオンモール土浦で1月4日に観覧無料のお笑いライブが開催されます",
+      "source": "号外NET",
+      "date": "2027-01-02T06:22",
+      "city": [
+        "kinko"
+      ],
+      "category": "event",
+      "emoji": "🎪",
+      "url": "https://tsuchiura-kasumigaura-ishioka.goguynet.jp/2027/01/02/kojima-yoshio-live-2027/",
+      "sure": true
+    },
+    {
+      "id": "4b49b2c70dc4",
+      "title": "今日、妻は何回笑ったか《看取り医者は見た！》59",
+      "source": "NEWSつくば",
+      "date": "2027-01-02T06:00",
+      "city": [
+        "tsukuba"
+      ],
+      "category": "news",
+      "emoji": "📰",
+      "url": "https://newstsukuba.jp/63682/02/01/",
+      "sure": false
+    },
+    {
+      "id": "b4d1a7b95dc8",
+      "title": "平和マネキン、イオンモール土浦「くらしの困りごと相談会」をレンタル什器で支援",
+      "source": "朝日新聞",
+      "date": "2027-01-02T05:04",
+      "city": [
+        "kinko"
+      ],
+      "category": "event",
+      "emoji": "🎪",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5STGF1SjRnRkptejhRbXJYZXRLN0NGdzVBTVlCcjdtbV9NQm5RWERtNzFLMWNjM1ExZXludmVZa1dFRUFyZm5yeTdFekpDVVJlQkFXUkxJdk0xZk0?oc=5",
+      "sure": true
+    },
+    {
+      "id": "241d90ed8ae5",
+      "title": "茨城県の過去の天気(実況天気・2027年01月01日)",
+      "source": "tenki.jp",
+      "date": "2027-01-02T03:29",
+      "city": [],
+      "category": "ibaraki",
+      "emoji": "🗾",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BOGs2ZTVMRnpKNEx2a0poWF9LLXBTdDNqZEE1Y3hnNC16SVZfRjBVdF9KQkN1S3R2dW9KdnBUNFBxV3ZlVm10NVllXzZYUmdyLVlTdjdyZ3RSQQ?oc=5",
+      "sure": true
+    },
+    {
+      "id": "d21754ad41ae",
+      "title": "茨城県の過去の天気(雨雲レーダー・2027年01月)",
+      "source": "tenki.jp",
+      "date": "2027-01-02T00:31",
+      "city": [],
+      "category": "ibaraki",
+      "emoji": "🗾",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9EeGNmWmdFeGlKekM1blFzVUVFZVZ3RGV0U09pb0xOekpjdGNMQS1ILWNrcUFDVkhrV1R3R2dWWEtKUmlPVVZrZXExWl9nRWVYeGJv?oc=5",
+      "sure": true
+    },
+    {
+      "id": "e4de876f08d2",
+      "title": "茨城県の過去の雨雲レーダー(2027年01月01日)",
+      "source": "tenki.jp",
+      "date": "2027-01-02T00:22",
+      "city": [],
+      "category": "ibaraki",
+      "emoji": "🗾",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lM29ocDVaS1RfZzhxVHNqRnpvRTB2eV83YXZlY0xZRTZSR3pFd0ZKbE5SdkNYTVBNb3FIb3NvSmlDY3llZWhJem9sNGRyWU5CRmxGbDVnZw?oc=5",
+      "sure": true
+    },
+    {
+      "id": "eed76888888a",
+      "title": "【台東区】1月2日（土）～26日（火）10:00-17:30、台東区立浅草公会堂1階展示ホールでは「浅草にぎわい市」（入場無料）が開催されます。",
+      "source": "Howl.Link",
+      "date": "2027-01-01T23:10",
+      "city": [
+        "tsukuba"
+      ],
+      "category": "event",
+      "emoji": "🎪",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA3VlJ0Y08zSkttcUZUR2hSNEI5cDVYRFpWR1pacW1lWXpTTkFwV0dxUHBtTnRVV3JRS0Iw?oc=5",
+      "sure": false
+    },
+    {
+      "id": "7e13c697ef1f",
+      "title": "【足立区】ポンテポルタ千住で新春恒例「千本引き」開催！最大10,000円分のお買物券が当たるチャンス！新春バーゲンもスタートします。",
+      "source": "Howl.Link",
+      "date": "2027-01-01T20:00",
+      "city": [
+        "tsukuba"
+      ],
+      "category": "event",
+      "emoji": "🎪",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9QdVVIVDZyUHphcUp5OHNrbmUzRzNEVVJHcmJCQ21wMmJ5VzREY0VTRFRSbDU5Q1JfamE4?oc=5",
+      "sure": false
+    },
+    {
+      "id": "fd16a4fba353",
+      "title": "【写真・画像】新“ツバメの巣”を公開 ヤクルト、茨城に２軍施設 | | 全国のニュース",
+      "source": "佐賀新聞",
+      "date": "2027-01-01T16:43",
+      "city": [
+        "moriya"
+      ],
+      "category": "news",
+      "emoji": "📰",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtaGFrZTNnd3VfbTBhU18zbzMxVUtjek4wYXlQMjFVRGZUZDFHWkI4SUp4WW5TbjRteFZobU51bjZmNlFiRmdTSEk3bTdzaGN5YnNYRENqTTRWRVk0TWRiNzdwYVA?oc=5",
+      "sure": true
+    },
     {
       "id": "485011a4d1e8",
       "title": "地面に這いつくばり… 今季一番の強風 5人けが 近くでニューイヤー駅伝（テレビ朝日系（ANN））",
@@ -13,6 +177,19 @@
       "category": "event",
       "emoji": "🎪",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VLWUzSkJWeHlhSUJ4aTdDSVVDSEliek9NZnhjUlgtM2lkYUdqWXY1TTdLNDA1VW82eUxEYjlWeUExYUZob3Vhb2JNMGdXdVgtdmhIQzZXa0dGWE9EdmZIcF90SEJhZEg3LWdtejBIQmVXazFwbjR1aUtqNWhOWUk?oc=5",
+      "sure": true
+    },
+    {
+      "id": "950ed6526e91",
+      "title": "先輩移住者のリアルを体験！茨城県石岡市の「石岡暮らし体験」を実施",
+      "source": "朝日新聞",
+      "date": "2027-01-01T16:04",
+      "city": [
+        "kinko"
+      ],
+      "category": "news",
+      "emoji": "📰",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93N2FHSHhLSkp2RFNYRG9LQkVzS2tzOXdQekJreUlwNGJjbGU0dzNLdEIzaUNwZkVPdjA2ekxBVnZRWGpMSU1tQjdfVEN6M1pUazZLZnpTdTFaVVU?oc=5",
       "sure": true
     },
     {
@@ -102,6 +279,19 @@
       "category": "news",
       "emoji": "📰",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OOXR4S0NsQjlkYVFWSGpjcVRmTmhnbGpCRDVobmdtQURKMld3dVdnYUNhVmdhVnpCbHNTWDBjTThvaHEyRGItMUF5UjBpOXphbE5mNTF1V05LVzZrbzR3MVNBajQzQQ?oc=5",
+      "sure": true
+    },
+    {
+      "id": "2c071362d36a",
+      "title": "「ここは茨城じゃないと思ってしまう」 イケてると思う「茨城県の街」ランキング→選ばれた1位に「街が綺麗」「豊かな自然やアクセスの良さが共存してる」の声（ねとらぼ）",
+      "source": "Yahoo!ニュース",
+      "date": "2027-01-01T10:20",
+      "city": [
+        "tsukuba"
+      ],
+      "category": "news",
+      "emoji": "📰",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kWjRUdlJWQV9LckN5N2EtbUNxN2wtUFhPMEkwTmd5NFRUaVhWQlJqN2pBTVlQYXBoTUZGZGV3Z1JKbzFqVnRUNGFaQ3ZwVS1vQVpzd1c3WldyUFBhejk5RExjc0VtUW9GM3J0cmtvWERhSWhRaVFOa19sZzBLcEE?oc=5",
       "sure": true
     },
     {
@@ -235,6 +425,19 @@
       "sure": false
     },
     {
+      "id": "00fb07373b78",
+      "title": "【競輪予想】取手競輪で新山響平が新年の白星発進狙う 本日のイチオシは本命党におススメの岸和田12R | 競輪ニュース - netkeirin（ネットケイリン）",
+      "source": "netkeirin",
+      "date": "2027-01-01T03:12",
+      "city": [
+        "kinko"
+      ],
+      "category": "event",
+      "emoji": "🎪",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CLTJLTE9xZWtnOHBGZkIyeUxNZUt2WVVfdmdlTzBNVmtWMGxxUXFLc1NIck83aDVLNUctR2w0c2V6MDFsRFpBTzV1MFI4dzdiLVlRRDN6LV81TkJjTnJDQm5MUDhrZHB5RUHSAW9BVV95cUxOczhCd2tsc1VaeWtfODFJblQwbFJaUDFaUndkdDBFMXNRVjkxY3lIcldHaTlFMkM2NmhoWGhLcXc0Yy1RR1BnXzdJQWpUVmFDaHAyTG9oeUZ4WURBemRrSHZneFRRNFBsYWo1eWI4RzQ?oc=5",
+      "sure": true
+    },
+    {
       "id": "5711bf824566",
       "title": "つくば市に屋内ミニゴルフ施設「Fun’N Magic Mini²-Golf」",
       "source": "Dellows News",
@@ -245,6 +448,19 @@
       "category": "event",
       "emoji": "🎪",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1wRnJyWnZzQnZHMS1qb0pVWXUxYVZxY081dGh1aS1oT09OdE9KMkNMN0JWYVZIdlBlQjNEUWkycXkta2RRNHU0?oc=5",
+      "sure": true
+    },
+    {
+      "id": "8014dd48f691",
+      "title": "遺族「ほんの少しでも情報を」 茨城の夫婦殺害９年で呼びかけ",
+      "source": "山陽新聞",
+      "date": "2027-01-01T02:03",
+      "city": [
+        "tsukuba"
+      ],
+      "category": "news",
+      "emoji": "📰",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XWGJBcDZINjRjZDJkYmNDQjluajc4bXVnb292RDFVbFE0UmE5Ty03T2FQdE55SlQzS09ZZ0kxbHpwR1VQUm9la3dXTzQ1ckxhRnNEMmhOSC14UQ?oc=5",
       "sure": true
     },
     {
@@ -440,7 +656,7 @@
     },
     {
       "id": "679108325d03",
-      "title": "茨城県つくば市にある、リサイクル技術の開発や廃製品の分析などを担う「SURE PROST」（産業技術総合研究所提供） - 都市鉱山、茨城に拠点集積 新技術開発で活用促進へ",
+      "title": "茨城県つくば市にある、リサイクル技術の開発や廃製品の分析などを担う「SURE PROST」（産業技術総合研究所提供）",
       "source": "西日本新聞me",
       "date": "2026-12-31T16:05",
       "city": [
@@ -876,6 +1092,32 @@
       "sure": true
     },
     {
+      "id": "db4c86c98167",
+      "title": "ガチで旨い「ラーメンWalker茨城グランプリ」総合部門発表！1位はフレンチを取り入れた鶏白湯",
+      "source": "ウォーカープラス",
+      "date": "2026-12-30T17:00",
+      "city": [
+        "tsukuba"
+      ],
+      "category": "gourmet",
+      "emoji": "🍜",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UQk5maDd4TlZodjhxdzRuc0FDc0t5T2VSUUhQNld4Vi14cko1czlLczlFZExzSV84YU1Db3paZ0tkdzdpNEw2ZmFYV0F3R3BDdVRLMNIBWkFVX3lxTE1sNDlMb2ZzbnA4VFA1bGRsb3E3eWFvU0RlY3lxNW0xZUVSZC1Vbk93SkdNWU1rbndvVWo5NHVDUUVBQjVfdU1VNEZrZHRid01uQUNzc3BoYkQ1QQ?oc=5",
+      "sure": true
+    },
+    {
+      "id": "736bc5a6b911",
+      "title": "「自分たちはまだまだ」…大野蓮と青井遙臣、土浦日大の2ガードが挑む夢の続き",
+      "source": "バスケットボールキング",
+      "date": "2026-12-30T16:37",
+      "city": [
+        "kinko"
+      ],
+      "category": "event",
+      "emoji": "🎪",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11dm5zTURVVENvZkdDRGJjSFRZWkkwdFlPM1RnQ2dNNFhfZWwzOGdEODZvbTJESmRIdGNwSnBoMm5VaC1vQUhVRFZHYzZlN3cxNmZ1QWVBUG9kenhJaGJwRzFpLVlUcWR4ZTJn?oc=5",
+      "sure": true
+    },
+    {
       "id": "bed3e26ece80",
       "title": "画像1 / 7＞ポップでガーリーなエスターバニーがPOP UP開催中！買い物するほどたくさんもらえる豪華ノベルティもお見逃しなく",
       "source": "ウォーカープラス",
@@ -934,6 +1176,28 @@
       "category": "ibaraki",
       "emoji": "🗾",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KQWNFdld2WDBNem1yY3BPekFOTnVpQ1FYUXZwQUpOQjVCQzR0cUlsTVotU1dSUEtLWGFSNEg0bkVJa2UxRWNXQVpkT0kyaHNtMy1rX21QZkNxWFhCZ2JHWEVBSERDejRUX21MU0hHcWE1N2RNT3FsSG84N3JtOFE?oc=5",
+      "sure": true
+    },
+    {
+      "id": "d88b6840715d",
+      "title": "震度1 茨城県北部 2026年12月30日14:44ごろ 地震詳細 | 山梨のニュース | ＵＴＹテレビ山梨",
+      "source": "TBS NEWS DIG",
+      "date": "2026-12-30T14:44",
+      "city": [],
+      "category": "ibaraki",
+      "emoji": "🗾",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS2FGSjBxbHhXemlEbHcwNzRKdDB0Q1lKSnlOUnZEd2U0VkR3OGxiRjVDdmJrOE9VT0hYM0lLTnc0U2dUM3cycWVuSVZydHFRWk50ai1EMTBUaEdtc0pjcmhWNzBHOUNEbXN6dFJqN0lWRzc2TlEtOUtXNUg1ejBmR2VPc0tZUXM?oc=5",
+      "sure": true
+    },
+    {
+      "id": "b1bb084ad2bd",
+      "title": "震度1 茨城県北部 2026年12月30日14:44ごろ 地震詳細 | 沖縄のニュース｜RBC 琉球放送",
+      "source": "TBS NEWS DIG",
+      "date": "2026-12-30T14:44",
+      "city": [],
+      "category": "ibaraki",
+      "emoji": "🗾",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUGtaYWt2ZU96U1ltMksweE5UaUx3TFFVMEJSWUZqNDRGYXNpd2RTTTZQbzVjWEVmY1ltYzRCMGJvanFlcl9LVGdOdlpTZXRYVjd1Qk5sUnQwY1lvS0NBWVd2NzgwVVNGYno4ZmMxSzRoQlYwZTNGRVU3TVNIdVE0WnhOZXBYa2c?oc=5",
       "sure": true
     },
     {
@@ -1104,6 +1368,19 @@
       "sure": false
     },
     {
+      "id": "d5fb0e0e4a8d",
+      "title": "支援団体「犯罪率高 い 根拠な い 」 茨城、牛久入管考える会",
+      "source": "山陽新聞",
+      "date": "2026-12-30T09:26",
+      "city": [
+        "kinko"
+      ],
+      "category": "news",
+      "emoji": "📰",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnMGhMWDdEbzRISThGczlYd1I2YTV2SGtoLUl1V2xHczhtek12WUJ1WmZZN2k2MFVfUkt3cHdUanFHYlpnMTl3TDRaeGcxSl91VW1wR1dPZG40bEN1UXkxN0hIdFh2Z1AxUEJmQVVGQkRCWk54LUNubmhCSmtvUQ?oc=5",
+      "sure": true
+    },
+    {
       "id": "70f0044a09d2",
       "title": "孤独のグルメの配信はどこ？見る順番と配信・大晦日の放送時間",
       "source": "アットエス",
@@ -1128,6 +1405,19 @@
       "emoji": "📰",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaFo3NEhBeEx6VUJvdHIxWmQ0U3h0WjNjN3NLTW1jQTRlTVRIZ3QxdHhxTFJDSW5OLVFBb3J2MzZwbm15U0l4cVFYS2tyemJaUzdlSHAtMG4yM0Nrb21RNTg1T0pxOFR3TXlkTjJod0t6WUtLRTBvbkJMNHQtMklMUk5UY2NCTTktWVU2amlB?oc=5",
       "sure": false
+    },
+    {
+      "id": "38168d52674e",
+      "title": "「林野火災注意報・警報」運用開始受け 牛久の年越し花火 中止に 大仏ライトアップなどは継続",
+      "source": "東京新聞",
+      "date": "2026-12-30T07:41",
+      "city": [
+        "kinko"
+      ],
+      "category": "event",
+      "emoji": "🎪",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50bnlzTlYzRVktSTUzeDAydnFudzN2M1lEOEVfUDVZVDFid2NQMFBZWEx0a0lQMFVZUXQyR3NtWVk2bHF0SzhEdzFCakZHMUFNbENB?oc=5",
+      "sure": true
     },
     {
       "id": "bcea1a7cae3b",
@@ -1345,6 +1635,19 @@
       "sure": false
     },
     {
+      "id": "25230ddf0225",
+      "title": "「リサとガスパール」のかわいいグッズが集結！ポップアップを全国各地で開催中",
+      "source": "ウォーカープラス",
+      "date": "2026-12-29T17:00",
+      "city": [
+        "tsukuba"
+      ],
+      "category": "event",
+      "emoji": "🎪",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81VDNpT2xKaE5DcnV6b1J2c2hzb19zNGpzYnFjcUtjUi0yTDFuaGdxMDM5LTNOcEVRaTNTYmdNMlREWDN5OFhUVjVVTVlyUU1PV2ExR0N30gFbQVVfeXFMTVpZbWlydG5IS1pSNjhWR0xCZ2VUZzFIczNaMGVFMkZGZ3BrdE1WUjdoVF90Umprb2huRXlPYWQ0ak9lTEZ2MDRSdVZaQ3VlVnFqN2VfeVp4V0k4cw?oc=5",
+      "sure": false
+    },
+    {
       "id": "6afd6de8f3e9",
       "title": "【つくばみらい市】みらい平東地区で進む戸建て中心の住宅地づくり、2027年4月に造成工事に着手する予定です",
       "source": "号外NET",
@@ -1407,6 +1710,19 @@
       "category": "news",
       "emoji": "📰",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZQnFXNzdCUUZJQmtHbnplem52VEZnLTBaek5wem9hYXZtcVloaWNXZUNNRDhyR29EYS1ja1FMbFZFeDg3LTQ0d2tOLUQzYUdFdmxyaU9TQXE3V01NcnBzTWY3SjRIbGRoTThOSlRjRjQzU3JEbWNrb0cxRQ?oc=5",
+      "sure": false
+    },
+    {
+      "id": "a44832719147",
+      "title": "第50回全日本U-12サッカー選手権大会2026 川崎フロンターレが優勝",
+      "source": "iezo.net",
+      "date": "2026-12-29T12:53",
+      "city": [
+        "tsukuba"
+      ],
+      "category": "kids",
+      "emoji": "🧒",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFSTNDRUZuQ21aUzR2QmdGbDg1Y2J2di1udUZ0M19kUXdRMXJCT1F4SGxZd2tDVHRadUo3WktPbzUyYUVtZlhiWHJkVVc5OGV5cTRSYkdzZEt3UQ?oc=5",
       "sure": false
     },
     {
@@ -1882,84 +2198,6 @@
       "sure": false
     },
     {
-      "id": "407f55d2e1e9",
-      "title": "広瀬隆さん死去、83歳 『東京に原発を！』話題に（写真・画像 2/2）",
-      "source": "zakⅡ",
-      "date": "2026-12-28T23:56",
-      "city": [
-        "tsukubamirai"
-      ],
-      "category": "news",
-      "emoji": "📰",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaUZBdXhDMkFCWS1WTkxTOGpBTnF1V0Nuay04TnVJQVhHTTR0Y3FSeC1UMDRvREpCSXktNkVQUTk0SlZzY1IyekZBaENqdExRektaQ3NUdjFZbHRUMXJvMERTZkxvUlB1dVpuOU8tb1dCSWZVaHBKUjJnSkNGekNkNk50LS1pd3NQRGR1ckZWdm9VTUpQT0xhSUpUQmxRc3lrbW1vRg?oc=5",
-      "sure": false
-    },
-    {
-      "id": "308ef1247e19",
-      "title": "【2027年1月1日・2日】高崎駅西口駅前通りで「高崎だるま市2027」｜日本で一番早いだるま市、開運たかさき食堂も",
-      "source": "ぐんぐるブログ",
-      "date": "2026-12-28T22:39",
-      "city": [
-        "tsukuba"
-      ],
-      "category": "gourmet",
-      "emoji": "🍜",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OZ3VrRTR6OFd2Y09Gd1ZiaEJpVlZhekluSWlsUjVjUWw3YjZDUE5jSmUzTGFVc2k0VnBWbmdFMW9nUkNzUXBHY2pWc2k1cFdYSXlMY01NV1hvOS1UR1BlNlYyaFY?oc=5",
-      "sure": false
-    },
-    {
-      "id": "ba70b73e4a6e",
-      "title": "茨城県の雨雲レーダー(実況) / リアルタイムの雨雲",
-      "source": "tenki.jp",
-      "date": "2026-12-28T22:38",
-      "city": [
-        "kinko"
-      ],
-      "category": "news",
-      "emoji": "📰",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9acjlJODA5VFFLUDZmd1BVRXZwbl85Y19CNkhyQ2hUTER1eEtNR3BGeDJ2bXJaQVBjS0x0LUpGWUVQQQ?oc=5",
-      "sure": true
-    },
-    {
-      "id": "a5f3c6a11b03",
-      "title": "K-1 12.29 横浜：急きょ大久保琉唯と王者エキシ、RISE世界王者 安本晴翔「団体の壁が徐々に無くなるのは凄くいい」。須藤元気P「ONEともオープンに交流できれば」",
-      "source": "BOUTREVIEW",
-      "date": "2026-12-28T21:54",
-      "city": [
-        "tsukuba"
-      ],
-      "category": "gourmet",
-      "emoji": "🍜",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aYmt2MFpOS21oa1dZbEdEb0tENG1EOVBkLUtqUnlhbUljTk83LW94dDNKNXJjX1UzRi1xQ3g2M0xFeWJOb0JMbGNFNE10dnZIbHJlcHpyeUN3REVnTHNV?oc=5",
-      "sure": false
-    },
-    {
-      "id": "df46ad98bc0a",
-      "title": "飲食店でノロウイルス集団食中毒 14人が症状訴える茨城・つくば",
-      "source": "テレ朝NEWS",
-      "date": "2026-12-28T21:15",
-      "city": [
-        "tsukuba"
-      ],
-      "category": "news",
-      "emoji": "📰",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHV2xmemFES2kwWGxNeXRGZG54ekZ4U1pxSXdsUVJlUFJRM2dnTHhiMzZ6X1M5SVRPNk1SLW1tN3NrVjhHSG1NQWozVGhxR2wybFJuOXRyTi15OG0yV19reEVsNmhxNmIyX2s5V1VBcXluQQ?oc=5",
-      "sure": true
-    },
-    {
-      "id": "dd3a4ae115f6",
-      "title": "飲食店でノロウイルス集団食中毒 14人が症状訴える茨城・つくば（テレビ朝日系（ANN））",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-28T21:15",
-      "city": [
-        "tsukuba"
-      ],
-      "category": "news",
-      "emoji": "📰",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RYlR0SU9qdXVkVGsyV2dLT20yZTBGTlRoTzZoSDZ0aGphQzhyNHEzc0hJem9SSWNRMkl4RXN5aVFnbHhyR19FN05yZDRPX0R1MGNYSDNhYl9IYmlyRndsM09uSlJsb2gyeGZUV3dHVHhGT1VpQlU2RnFPZVotRjA?oc=5",
-      "sure": true
-    },
-    {
       "id": "71a86d980fdb",
       "title": "茨城県の過去のアメダス実況(2026年12月27日)(積雪深)",
       "source": "tenki.jp",
@@ -1971,194 +2209,13 @@
       "sure": true
     },
     {
-      "id": "4752538d8291",
-      "title": "交差点左折の車が自転車巻き込み60歳男性死亡 茨城・牛久市 最新の社会ニュース【随時更新】",
-      "source": "ABEMA",
-      "date": "2026-12-28T19:30",
-      "city": [
-        "kinko"
-      ],
-      "category": "news",
-      "emoji": "📰",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaUFlZ1R1M25rZUlwdzVTQVpGWGU2S3RUZG5Rd0Rab2RrUXM1SXM0MG9sREljYjdMZDB4YTRtekV6TGtkTFN2V3M2eUJ2ZkMzTi1zWWppM2FyWDg?oc=5",
-      "sure": true
-    },
-    {
-      "id": "3da28f4afa23",
-      "title": "昭和レトロな温泉銭湯 玉川温泉で昔懐かしい日本のお正月。餅つき、縁日、ちんどん屋など三世代で楽しめる新春イベントを開催",
-      "source": "産経ニュース",
-      "date": "2026-12-28T18:53",
-      "city": [
-        "tsukubamirai"
-      ],
-      "category": "event",
-      "emoji": "🎪",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DcW5sdHhXWW4wUEhnLXhEWnhnRlQyc0NVX1picmY3bk5iaU10T2RwVHJVVk1yVnJ1SGV5RENhN0ZDWEdVTWc4SkpieHY2SzdiSVh4NjM3TkdkbFljYXVvRGhDdzVmXy1acDk0VDI3YmZPUVhwaU5NYXQ0NA?oc=5",
-      "sure": false
-    },
-    {
-      "id": "48f9dea9659a",
-      "title": "「全国100軒の書店の本棚から。」2026年新刊ガイド〜関東エリア編〜",
-      "source": "TRILL",
-      "date": "2026-12-28T18:50",
-      "city": [
-        "tsukuba"
-      ],
-      "category": "event",
-      "emoji": "🎪",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RbjdLNkk2UVdxOGNJNjZQZXNwdm9vN0JQdGt6MVQ5WlAzYmN4M09FeW9iWndBeUNmb2dfZkwybDBBN0FCUmRsZlFqSmJwX00?oc=5",
-      "sure": false
-    },
-    {
-      "id": "e18013d1a470",
-      "title": "カラオケ ビッグエコー守谷店の今日・明日の天気 週末の天気・紫外線情報【お出かけスポット天気】",
-      "source": "tenki.jp",
-      "date": "2026-12-28T18:22",
-      "city": [
-        "moriya"
-      ],
-      "category": "kids",
-      "emoji": "🧒",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZMHpmbDBFWHJ2OHE3SWhfQmNrcHpJS0ZwM2toSlliT05weE1YQThYTDlkLVR0WU9KX0lGd3VHdnh5VXVjd3lGTTk4MFNxaERPVnc?oc=5",
-      "sure": true
-    },
-    {
-      "id": "a853d5a9f6ab",
-      "title": "左折時に自転車と衝突か 60代男性が意識不明",
-      "source": "ABEMA TIMES",
-      "date": "2026-12-28T18:07",
-      "city": [
-        "kinko"
-      ],
-      "category": "news",
-      "emoji": "📰",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBncVgwMHVSVlFNQXpSZmJaaGozY2lrb0dHUm9FRWlSNDltemRycEVsS18yWDNyWmtNTTY5VEh3VlUtTGFvR3VPN3U4YWowWDdqM2RZcw?oc=5",
-      "sure": false
-    },
-    {
-      "id": "5521402a95b9",
-      "title": "【写真・画像】左折時に自転車と衝突か 60代男性が意識不明 1枚目",
-      "source": "ABEMA TIMES",
-      "date": "2026-12-28T18:07",
-      "city": [
-        "kinko"
-      ],
-      "category": "news",
-      "emoji": "📰",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQSVNYTTFUU0dVM3hWdWRKWkh3SUlNSXFBUWRxcWRsUUxzal9yOGg5RTdVVkRwU1dvZER0R01Ob0ZjMXM1cGM3RkY4Ym51WUl3a0loUC1OeFdFZw?oc=5",
-      "sure": false
-    },
-    {
-      "id": "1947b11aec83",
-      "title": "「取手市郷土作家部門展 彫刻」を開催します",
-      "source": "取手市",
-      "date": "2026-12-28T17:29",
-      "city": [
-        "kinko"
-      ],
-      "category": "event",
-      "emoji": "🎪",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZDhBNkw5QjRaZUdMaksxbm10V1l4ZHVya0N0Vy1GTGhQU1hGc1VWQmViLVhpQ3VRS0pfTy1qWlZJdVRHTW9XTmtyTHhqdWx2U0pmM2tycVpjNWdBWWgyTlZSbTlYUGdYdkRuT3JFYmpkZ1dIQ0M5VTB3SE1INV84ZDdGVnBHZU44TmVZcWptX0RIbFhPdVVPdGNsRjRocHZpeW1F?oc=5",
-      "sure": true
-    },
-    {
-      "id": "40bd4196f26c",
-      "title": "交差点左折の車が自転車巻き込み60歳男性死亡 茨城・牛久市",
-      "source": "テレ朝NEWS",
-      "date": "2026-12-28T17:16",
-      "city": [
-        "kinko"
-      ],
-      "category": "news",
-      "emoji": "📰",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EU29TUlc1X3VYRUN3S1pRUVBIcmFIM0Naa0NCXzlyVTNaaTdJbkVrVUlrenRUVUJlaDRmMGx6OHpGeklFRkdVdVZPYUg1al9CbEpfYTlUODNVNWZucEd1T3BZZ0ZDRDRLNl9ka3A4aFBhdw?oc=5",
-      "sure": true
-    },
-    {
-      "id": "32d4c17abbfe",
-      "title": "交差点左折の車が自転車巻き込み60歳男性死亡 茨城・牛久市（テレビ朝日系（ANN））",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-28T17:16",
-      "city": [
-        "kinko"
-      ],
-      "category": "news",
-      "emoji": "📰",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVWpIV3pKWFFqbU5hd19qUzI1YS14enY0cTFaR1pxQW5VRVI4R3NmZU10VFhfUmlNbjBFSFl4RWF2RGpmVzBBVXZfdC1xUFBuOUVfYmQ1WFcyOHpGdGxURzZ6RGExbHIwNXNGYVdWSUl2Vjdvd05idF9mOHU0U1ZINlJoNTVXd1p6YllJQzFB?oc=5",
-      "sure": true
-    },
-    {
-      "id": "f68ade328115",
-      "title": "【牛久】柏田神社 御朱印第4弾(令和9年版)の授与開始",
-      "source": "https://www.lovelive-anime.jp/",
-      "date": "2026-12-28T17:04",
-      "city": [
-        "kinko"
-      ],
-      "category": "gourmet",
-      "emoji": "🍜",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtNlNaNGVKdkl2Z195bEJBQUhDaF82ZGlLOGo3bElMVWhFVHBsQ3pHcEptYjlVN0dLdHNRTGJyczdCSktva2pGaFRDSWpuWDdmZGxYNjNyQWVjclk?oc=5",
-      "sure": true
-    },
-    {
-      "id": "fc2144f6859f",
-      "title": "みらい入学応援給付金（市独自施策）",
-      "source": "つくばみらい市",
-      "date": "2026-12-28T17:00",
-      "city": [
-        "tsukubamirai",
-        "tsukuba"
-      ],
-      "category": "news",
-      "emoji": "📰",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUjM4bWtYYUpTMjIzUDJobE9IOFg1STU4bzdmYnNDMlo5c2d6bVFIdUNNN0pacEt3OEZTM21uVmE4cDdHZnRZeHFuOTF3X0pHcnJJdm52dm5jTmtTWC1RWFIwZmpKcjY3dTNGdG13c081N1B1TnlqZ01LZDBaVlIxVnBTOVRsSHFIcnVEYTA0WVFoUmla?oc=5",
-      "sure": false
-    },
-    {
-      "id": "e75ff2d8f7a8",
-      "title": "不思議な空間が広がる「世にも不思議な美術展～トリックアートの世界2～」が茨城県つくば市で開催中",
-      "source": "ウォーカープラス",
-      "date": "2026-12-28T17:00",
-      "city": [
-        "tsukuba"
-      ],
-      "category": "event",
-      "emoji": "🎪",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40TmlVVFNfQ2Q1VTFvTjJhZ0x2QWx0bElNQ2ptMXBTcE5Gd3c2MFBhNkVuVk5NZXdrSWI5WXF3eVFIVVFvaUgxNERNcV9MaUpQbkZFRNIBWkFVX3lxTE9HYnNQTzhDOW9XM0RrX3FjR2h5U2xmbFZPYm5kQkZVejZCdUdpSGtfY3hyZEE0S3YzSWZmU1hkQlBlZ181dXhndkRVWnhhSjl0WjU4enNXa29pQQ?oc=5",
-      "sure": true
-    },
-    {
-      "id": "1f9859d1913e",
-      "title": "「結ヶ丘女子高等学校キッチンカー」より新メニューのお知らせ",
-      "source": "www.lovelive-anime.jp",
-      "date": "2026-12-28T17:00",
-      "city": [
-        "kinko"
-      ],
-      "category": "gourmet",
-      "emoji": "🍜",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IdjkwV0lOcnJ0Y2kyNUFUWGdFOVp2U1lNZ0xrTGNzWTU2TkZFN3hlV3RvQ0ZMTGhhQlFlT2lZekRyOTVFX2dDSlBFcmgxSU1yb0FzUC1keFpPRkE?oc=5",
-      "sure": false
-    },
-    {
-      "id": "c968fa8d7a09",
-      "title": "第２回「堀幸太とつくばの幸せを語る会」実施😀",
-      "source": "選挙ドットコム",
-      "date": "2026-12-28T17:00",
-      "city": [
-        "tsukuba"
-      ],
-      "category": "news",
-      "emoji": "📰",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QODE3dlpBVWlDZ3lHSmdvVF9UVnhGckZLVDhIVlJTeGQtbHNDM0hTMi1pQTk2ZnBFR0l6RVVLSVUzdUNLLU5MRUxDRE9xYzhCVkZrWThUWDBuU05vTUc4?oc=5",
-      "sure": true
-    },
-    {
       "id": "a6b1cecd54f9",
       "title": "年末年始に行きたい！茨城県内で12月29日～1月3日に開催のおすすめイベント5選（ウォーカープラス）",
       "source": "Yahoo!ニュース",
       "date": "2026-12-28T11:55",
-      "city": [],
+      "city": [
+        "kinko"
+      ],
       "category": "ibaraki",
       "emoji": "🗾",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Edk9RVXRRU2Q1X1FiY0ZrRkE2T0VBc0hWWkxZNnJZaXB4RFFBWXZPcHZIMTZQM0Yteng0d3B1Um9QdEtzVnVudzNVUkRudnpiYS1lN2QzYmR3SjBlZWlyT1lNX01aYUlMQ1Y3LTg0STRfbkpJclFJOXBQbDFUVTQ?oc=5",
@@ -2206,6 +2263,17 @@
       "category": "ibaraki",
       "emoji": "🗾",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QRUV0a0kxWU5XSFBBQ3huNTFQRTJDUklSdUc5Vk1iUUhvRTU5em1WanhQMWVWcTVheUp2U0ZDbTJ4TmRzZEFBQXJiZTFFOFRxZWpwUzNPcU5aWXdkcWFTY251cndXYzg?oc=5",
+      "sure": true
+    },
+    {
+      "id": "813eb8816e3c",
+      "title": "北茨城(茨城県)の過去のアメダス(2026年12月27日)",
+      "source": "tenki.jp",
+      "date": "2026-12-28T08:44",
+      "city": [],
+      "category": "ibaraki",
+      "emoji": "🗾",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6ZzhWOVU4OGNGdUN2TVhqVTVsVnNockQ3RDZqSmFUeFk0bWhzLUlnd3dqSi1nUUw1bVRVcmFUdENRbE51VmpObWlUdFJwMzBkRVZBczFoN3U1aUlwaVNsTkdpd244QQ?oc=5",
       "sure": true
     },
     {
@@ -2487,72 +2555,6 @@
       "category": "ibaraki",
       "emoji": "🗾",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RN1VRcUlEUk9OUjk5YThxTU5rZWExZGJlY3lMQlB2R1JXbUxhbDNnVS03TTAxaFI3eDVQdEIzVzR5T1BVNkJZa3dyMUd0OUVOQnVKRTRFRQ?oc=5",
-      "sure": true
-    },
-    {
-      "id": "990c39fbf5f8",
-      "title": "茨城県の過去のアメダス実況(2026年12月25日)(積雪深)",
-      "source": "tenki.jp",
-      "date": "2026-12-26T07:06",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WRTJjX3VOUW5fV0Q4a21oR1dPUVJoWElydFhwdDNQYkJ0ZkZjaVl6TVo0SjJQdnNKUjl2Ny00UWV5dHlVWlFFQVB4ckloaHMzRVFQRmtWSHI3UzFtQXhGTllHdS0?oc=5",
-      "sure": true
-    },
-    {
-      "id": "0e53d32251df",
-      "title": "鹿島アントラーズ、クラブハウスの移転を断念…協議してきた茨城県潮来市に内示",
-      "source": "読売新聞",
-      "date": "2026-12-26T05:00",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VcUZGa3M2a2JKeFVpbEd1bGxva2NUbXF2Wi1VaFFwZFdybkw1b2c1OWxMNmdDeDJVLVpUMWFwNE9JUXZWTWJ1T0h4T2Z4RDktdVJzNkJaV2g4ZjBkVFlRWTVEWVI?oc=5",
-      "sure": true
-    },
-    {
-      "id": "4cab889e575d",
-      "title": "茨城県の過去の天気(実況天気・2026年12月25日)",
-      "source": "tenki.jp",
-      "date": "2026-12-26T04:16",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5Ym1pemFlTVFpV1JnTk1BVnRtQWpYcDdtV0JLS1RQOWRDTF8wTFRMU2JBU2lGU3haWHVUM0NHbWJnaTBqY05LUzdPRURSUzdGWm9DYm9iWFI3UQ?oc=5",
-      "sure": true
-    },
-    {
-      "id": "0ccc28cf2c39",
-      "title": "茨城県の過去のアメダス実況(2026年12月25日)(気温)",
-      "source": "tenki.jp",
-      "date": "2026-12-26T03:02",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PcTVScGRoa1I2TVRFOWpxbkhfT3lNNnphRUhfTjJ1dVZfLWV6ZmNBc1JCSzd1TmFxUGhhU2t4NVZrM1ZoQ3A4UFE5cV9DbFpmMThPM3dmY0o?oc=5",
-      "sure": true
-    },
-    {
-      "id": "d689937bf129",
-      "title": "茨城県の今日のアメダスの記録(12月25日)",
-      "source": "tenki.jp",
-      "date": "2026-12-25T20:46",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5YlJnUDJhUUJHUk9zTkdtZVlILXgxREVRaUw0QzBoenUwbXZMTlZpaW5FRVVLRTNQQTE3dDc5QzRTbTVJQ29LazFkZW1JQQ?oc=5",
-      "sure": true
-    },
-    {
-      "id": "7ad5e7433f06",
-      "title": "茨城県の過去のアメダス実況(2026年12月24日)(積雪深)",
-      "source": "tenki.jp",
-      "date": "2026-12-25T19:44",
-      "city": [],
-      "category": "ibaraki",
-      "emoji": "🗾",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QaGRKM3M1OG9yWFJXOEZFWWFEd1ZIeVdaTXRKdG5XUVktcFhmanJLTDZTUXdRU290SURMOTFTMWQ1RlZvZUF5WWRkOG5qck5HTHdiR3Vab1UtZXE1d2JiWXBld1g?oc=5",
       "sure": true
     }
   ]
